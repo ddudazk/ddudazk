@@ -1,4 +1,5 @@
-<img width="736" height="414" alt="download (3)" src="https://github.com/user-attachments/assets/0bda0211-1094-487f-97f3-2bff4d2235ba" />
+<img width="500" height="281" alt="Debbie Balboa" src="https://github.com/user-attachments/assets/4c5c9f61-85aa-4f34-9058-abba1ca65cd6" />
+
 
 # Eduarda Michele
 
