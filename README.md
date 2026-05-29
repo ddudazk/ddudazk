@@ -1,16 +1,90 @@
-## Hi there 👋
+<img width="736" height="414" alt="download (3)" src="https://github.com/user-attachments/assets/0bda0211-1094-487f-97f3-2bff4d2235ba" />
 
-<!--
-**ddudazk/ddudazk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Eduarda Michele
 
-Here are some ideas to get you started:
+**`Desenvolvedora de Sistemas`**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me chamo Eduarda Michele, residindo em Alumínio - SP. Sou estudante de Desenvolvimento de Sistemas no SENAI, onde também realizo uma especialização técnica em Programação com Python. Busco aplicar conceitos de lógica, automação e desenvolvimento de software na criação de projetos práticos e inovadores.
+
+
+<a href="https://www.linkedin.com/in/">
+    <img alt="LinkedIn" title="Meu LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-white?style=for-the-badge&logo=linkedin&logoColor=E91E63"/>
+</a>
+
+<a href="https://www.instagram.com//">
+        <img 
+            alt="Instagram" 
+            title="Meu Instagram"
+            src="https://custom-icon-badges.demolab.com/badge/Instagram-white?style=for-the-badge&logo=instagram&logoColor=E91E63"
+        />
+    </a>
+
+</p>
+
+---
+
+### Linguagens e Tecnologias
+
+<!-- <img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/> -->
+
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<br/>
+<br/>
+
+### Estatísticas
+
+
+<table>
+  <tr>
+    <td>
+      <img 
+        src="https://github-readme-streak-stats.herokuapp.com?user=ddudazk&theme=radical&hide_border=true" 
+      />
+    </td>
+
+<td>
+      <img 
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ddudazk&theme=radical" 
+      />
+    </td>
+  </tr>
+</table>
